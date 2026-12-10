@@ -1,0 +1,6 @@
+{
+  "name": "Prometheus Project: Infinity",
+  "description": "Unified Infiniti-City OS and Eterna Virtual Host with layered SVG studio, document intelligence, calibrated decisions, semantic search, Google Drive and Docs integration, score tracking, and dual-mode UI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
